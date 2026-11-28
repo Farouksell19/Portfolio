@@ -2,7 +2,7 @@
 
 Portfolio personnel d'un étudiant en Licence 3 Informatique (parcours MIAGE) à l'Université Grenoble Alpes, à la recherche d'un stage en développement web (Frontend / Full-Stack).
 
-**Voir le site : [https://VOTRE-LIEN.vercel.app](https://VOTRE-LIEN.vercel.app)**
+**Voir le site : (https://portfolio-m2b8abe50-farouk-e3ad.vercel.app/)**
 
 ## À propos
 
