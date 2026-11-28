@@ -1,43 +1,55 @@
-# Portfolio — Farouk Sellai
+# Portfolio – Farouk Sellai
 
-Site portfolio statique (HTML/CSS/JS pur, pas de build nécessaire).
+Portfolio personnel d'un étudiant en Licence 3 Informatique (parcours MIAGE) à l'Université Grenoble Alpes, à la recherche d'un stage en développement web (Frontend / Full-Stack).
 
-## Mettre en ligne (GitHub + Vercel)
+**Voir le site : (https://portfolio-m2b8abe50-farouk-e3ad.vercel.app/)**
 
-1. **Créer le repo GitHub**
-   - Va sur https://github.com/new
-   - Nom suggéré : `portfolio` (ou `farouk-portfolio`)
-   - Laisse-le vide (pas de README auto), clique "Create repository"
+## À propos
 
-2. **Pousser ces fichiers dans le repo**
-   Depuis ce dossier (`portfolio/`), dans un terminal :
-   ```bash
-   git init
-   git add .
-   git commit -m "Portfolio initial"
-   git branch -M main
-   git remote add origin https://github.com/<ton-pseudo>/<nom-du-repo>.git
-   git push -u origin main
-   ```
+Ce site présente mon profil, mes compétences, mes projets académiques et personnels, ma formation et mes coordonnées. Il est conçu pour être léger, rapide et lisible sur ordinateur comme sur mobile.
 
-3. **Connecter à Vercel**
-   - Va sur https://vercel.com et connecte-toi avec ton compte GitHub
-   - Clique "Add New... → Project"
-   - Sélectionne le repo que tu viens de créer
-   - Framework Preset : "Other" (site statique, aucune config nécessaire)
-   - Clique "Deploy"
+- Disponibilité : à partir du 31 mai, stage de 2 mois minimum
+- Mobilité : toute la France
 
-4. **C'est en ligne !**
-   Vercel te donne un lien du type `https://ton-repo.vercel.app`.
-   À chaque fois que tu fais un `git push` sur `main`, le site se redéploie automatiquement.
+## Contenu du site
 
-   Tu peux aussi brancher un nom de domaine personnalisé plus tard depuis
-   l'onglet "Domains" du projet Vercel.
+- **Profil** : présentation et informations clés
+- **Compétences** : frontend, backend, langages, bases de données, outils
+- **Projets** : IOTLAB, Interface E-commerce, UniScape, Cabinet Infirmier
+- **Formation** : parcours depuis le baccalauréat
+- **Contact** : email, téléphone, GitHub, LinkedIn et CV téléchargeable
 
-## Modifier le contenu
+## Technologies
 
-- `index.html` : texte, sections, projets
-- `styles.css` : couleurs, espacements, mise en page
-- `script.js` : menu mobile, animations au scroll
-- `assets/photo.jpg` : ta photo (remplace-la par une autre du même nom pour la changer)
-- `assets/CV_Farouk_Sellai.pdf` : le CV téléchargeable depuis le bouton "CV" du site
+- HTML5
+- CSS3 (variables CSS, grid, flexbox, thème clair/sombre automatique)
+- JavaScript (menu mobile, animations au défilement)
+- Déploiement : Vercel, relié à ce dépôt GitHub
+
+## Structure du projet
+
+```
+portfolio/
+├── index.html
+├── styles.css
+├── script.js
+└── assets/
+    ├── photo.jpg
+    └── CV_Farouk_Sellai.pdf
+```
+
+## Lancer le site en local
+
+Aucune installation n'est nécessaire. Il suffit d'ouvrir `index.html` dans un navigateur, ou de lancer un petit serveur local :
+
+```bash
+python3 -m http.server 8000
+```
+
+Puis ouvrir `http://localhost:8000`.
+
+## Contact
+
+- Email : farouk.sellai@etu.univ-grenoble-alpes.fr
+- GitHub : [Farouksell19](https://github.com/Farouksell19)
+- LinkedIn : [farouk-sellai](http://www.linkedin.com/in/farouk-sellai)
